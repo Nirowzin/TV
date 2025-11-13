@@ -1,0 +1,17 @@
+{
+  "name": "streamora-vercel",
+  "version": "1.0.0",
+  "description": "Streamora IPTV Player optimized for Vercel",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static build - no build process needed'",
+    "start": "vercel dev"
+  },
+  "keywords": ["iptv", "player", "streaming", "hls"],
+  "author": "Streamora",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
